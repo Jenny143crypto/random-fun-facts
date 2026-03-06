@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Fun Facts</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f2f2f2;
+            padding: 50px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        #fact {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Fun Facts</h1>
+<p>Click the button to see a fun fact!</p>
+<button onclick="showFact()">Click me!</button>
+
+<p id="fact"></p>
+
+<script>
+    const facts = [
+        "Bananas are berries, but strawberries are not.",
+        "Honey never spoils.",
+        "Octopuses have three hearts.",
+        "The Eiffel Tower can grow taller in summer.",
+        "Some turtles can breathe through their butts."
+    ];
+
+    function showFact() {
+        const randomIndex = Math.floor(Math.random() * facts.length);
+        document.getElementById("fact").innerText = facts[randomIndex];
+    }
+</script>
+
+</body>
+</html>
